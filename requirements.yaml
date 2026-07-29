@@ -1,0 +1,18 @@
+packages:
+  "framer-motion": "For cinematic page transitions, smooth sidebar expansion, and premium micro-interactions"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility for merging tailwind classes without style conflicts"
+  "lucide-react": "For crisp, modern icons across the UI"
+
+images:
+  - path: "artifacts/mytvapp/public/images/cinematic-bg.png"
+    description: "Deep dark cinematic background, abstract glowing nebulous shapes in deep midnight blue and black with subtle cinematic lighting, suitable for a premium TV streaming app background"
+    aspect_ratio: "16:9"
+  - path: "artifacts/mytvapp/public/images/app-logo.png"
+    description: "Premium minimal streaming app logo letter 'M' with a subtle glowing edge on a completely transparent background"
+    aspect_ratio: "1:1"
+
+notes:
+  - "The app relies on local storage for theme persistence and user settings."
+  - "Routes are handled via wouter. The Splash screen transitions to /home automatically."
+  - "Since there's no backend provided for media content, robust mock data is used for Live TV, Movies, Shows, and Radio."
